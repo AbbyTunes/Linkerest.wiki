@@ -1,0 +1,1 @@
+tables designed for Pinterest clone project
