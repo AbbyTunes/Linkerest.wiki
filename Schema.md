@@ -20,7 +20,6 @@ is_private       | boolean   | not null
 topic            | string    | 
 
 ## BoardsPins
-**can use through association
 column name      | data type | details
 -----------------|-----------|-----------------------
 id               | integer   | not null, primary key
@@ -52,7 +51,6 @@ user_id          | integer   | not null
 body             | text      | not null
 
 ## NotificationsImages
-**can use through association
 column name      | data type | details
 -----------------|-----------|-----------------------
 id               | integer   | not null, primary key
