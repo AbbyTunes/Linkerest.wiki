@@ -19,7 +19,7 @@ description      | text      |
 is_private       | boolean   | not null
 topic            | string    | 
 
-## BoardsPins
+## BoardsPins (might not need)
 column name      | data type | details
 -----------------|-----------|-----------------------
 id               | integer   | not null, primary key
@@ -36,7 +36,7 @@ title            | string    | not null
 description      | string    | 
 link             | string    | not null
 
-## Follows
+## Follows (between users)
 column name      | data type | details
 -----------------|-----------|-----------------------
 id               | integer   | not null, primary key
@@ -50,6 +50,12 @@ id               | integer   | not null, primary key
 user_id          | integer   | not null
 body             | text      | not null
 
+## Images
+column name      | data type | details
+-----------------|-----------|-----------------------
+id               | integer   | not null, primary key
+url              | url       | not null
+
 ## NotificationsImages
 column name      | data type | details
 -----------------|-----------|-----------------------
@@ -57,26 +63,16 @@ id               | integer   | not null, primary key
 notification_id  | integer   | not null
 img_id           | integer   | not null
 
-## Images
-column name      | data type | details
------------------|-----------|-----------------------
-id               | integer   | not null, primary key
-url              | url       | not null
-
-## Topics
+## Topics (bonus)
 column name      | data type | details
 -----------------|-----------|-----------------------
 id               | integer   | not null, primary key
 name             | string    | not null
 img_id           | integer   | not null
 
-## UserTopics
+## UserTopics (bonus)
 column name      | data type | details
 -----------------|-----------|-----------------------
 id               | integer   | not null, primary key
 user_id          | integer   | not null
 topic_id         | integer   | not null
-
-
-
-
