@@ -56,7 +56,7 @@ column name      | data type | details
 id               | integer   | not null, primary key
 url              | url       | not null
 
-## NotificationsImages
+## NotificationsImages (bonus?)
 column name      | data type | details
 -----------------|-----------|-----------------------
 id               | integer   | not null, primary key
