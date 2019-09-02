@@ -1,6 +1,7 @@
 tables designed for Pinterest clone project
 
-## Users
+## 
+```Users```
 column name      | data type | details
 -----------------|-----------|-----------------------
 id               | integer   | not null, primary key
@@ -9,7 +10,8 @@ email            | string    | not null, unique
 password_digest  | string    | not null
 session_token    | string    | not null, unique
 
-## Boards
+## 
+```Boards```
 column name      | data type | details
 -----------------|-----------|-----------------------
 id               | integer   | not null, primary key
@@ -19,7 +21,8 @@ description      | text      |
 is_private       | boolean   | not null
 topic            | string    | 
 
-## BoardsPins (might not need)
+## 
+```BoardsPins``` (might not need)
 column name      | data type | details
 -----------------|-----------|-----------------------
 id               | integer   | not null, primary key
