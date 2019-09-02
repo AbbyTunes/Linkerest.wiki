@@ -1,6 +1,6 @@
 tables designed for Pinterest clone project
 
-## Users
+`Users`
 column name      | data type | details
 -----------------|-----------|-----------------------
 id               | integer   | not null, primary key
