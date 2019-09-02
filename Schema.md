@@ -26,7 +26,7 @@ id               | integer   | not null, primary key
 board_id         | integer   | not null
 pin_id           | integer   | not null
 
-## Pins
+## Pins (with image)
 column name      | data type | details
 -----------------|-----------|-----------------------
 id               | integer   | not null, primary key
@@ -34,7 +34,6 @@ user_id          | integer   | not null
 title            | string    | not null
 description      | string    | 
 link             | string    | not null
-```img_url```
 
 ## Follows (between users)
 column name      | data type | details
@@ -43,20 +42,18 @@ id               | integer   | not null, primary key
 follower_id      | integer   | not null
 followee_id      | integer   | not null
 
-## Notifications
+## Notifications (with image)
 column name      | data type | details
 -----------------|-----------|-----------------------
 id               | integer   | not null, primary key
 user_id          | integer   | not null
 body             | text      | not null
-```img_url```
 
-## Topics (bonus)
+## Topics (bonus, with image)
 column name      | data type | details
 -----------------|-----------|-----------------------
 id               | integer   | not null, primary key
 name             | string    | not null
-```img_url```
 
 ## UserTopics (bonus)
 column name      | data type | details
