@@ -6,24 +6,24 @@ column name      | data type | details
 `id`             | integer   | not null, primary key
 `username`       | string    | not null, unique
 `email`          | string    | not null, unique
-`password_digest`| string    | not null
-`session_token`  | string    | not null, unique
+`passwordDigest`| string    | not null
+`sessionToken`  | string    | not null, unique
 
 ## `Boards`
 column name      | data type | details
 -----------------|-----------|-----------------------
 `id`             | integer   | not null, primary key
-`author_id`      | integer   | not null
+`authorId`      | integer   | not null
 `title`          | string    | not null
 `description`    | text      | 
-`is_private`     | boolean   | not null
+`isPrivate`     | boolean   | not null
 `topic`          | string    | 
 
 ## `Pins` (with image)
 column name      | data type | details
 -----------------|-----------|-----------------------
 `id`             | integer   | not null, primary key
-`author_id`      | integer   | not null
+`authorId`      | integer   | not null
 `title`          | string    | not null
 `description`    | string    | 
 `link`           | string    | not null
@@ -39,22 +39,22 @@ column name      | data type | details
 column name      | data type | details
 -----------------|-----------|-----------------------
 `id`             | integer   | not null, primary key
-`board_id`       | integer   | not null
-`pin_id`         | integer   | not null
+`boardId`       | integer   | not null
+`pinId`         | integer   | not null
 
-## `FollowUsers`
+## `FollowUsers` (bonus)
 column name      | data type | details
 -----------------|-----------|-----------------------
 `id`             | integer   | not null, primary key
-`follower_id`    | integer   | not null
-`followee_id`    | integer   | not null
+`followerId`    | integer   | not null
+`followeeId`    | integer   | not null
 
 ## `FollowBoards` (bonus)
 column name      | data type | details
 -----------------|-----------|-----------------------
 `id`             | integer   | not null, primary key
-`user_id`        | integer   | not null
-`board_id`       | integer   | not null
+`userId`        | integer   | not null
+`boardId`       | integer   | not null
 
 ## `Topics` (bonus, with image)
 column name      | data type | details
@@ -66,8 +66,8 @@ column name      | data type | details
 column name      | data type | details
 -----------------|-----------|-----------------------
 `id`             | integer   | not null, primary key
-`user_id`        | integer   | not null
-`topic_id`       | integer   | not null
+`userId`        | integer   | not null
+`topicId`       | integer   | not null
 
 ## Images (Removed - store in frontend)
 ## NotificationsImages (Removed)
