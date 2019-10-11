@@ -24,16 +24,7 @@ column name      | data type | details
 -----------------|-----------|-----------------------
 `id`             | integer   | not null, primary key
 `authorId`       | integer   | not null
-`title`          | string    | not null
-`description`    | string    | 
 `link`           | string    | not null
-
-## `Notifications` (with image)
-column name      | data type | details
------------------|-----------|-----------------------
-`id`             | integer   | not null, primary key
-`userId`         | integer   | not null
-`body`           | text      | not null
 
 ## `BoardsPins`
 column name      | data type | details
@@ -41,6 +32,15 @@ column name      | data type | details
 `id`             | integer   | not null, primary key
 `boardId`        | integer   | not null
 `pinId`          | integer   | not null
+`title`          | string    | not null
+`description`    | string    | 
+
+## `Notifications` (with image)
+column name      | data type | details
+-----------------|-----------|-----------------------
+`id`             | integer   | not null, primary key
+`userId`         | integer   | not null
+`body`           | text      | not null
 
 ## `FollowUsers`
 column name      | data type | details
